@@ -1,0 +1,10 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc ec7fe5f5545444024f5465046de7dffeec8d6c93f58a25f068047d86e213caa8 # shrinks to media_id = "Aa00Aa0A", ts_secs = 0
+cc e98d39fa134d99594af4c2ab0641a02d3b647acd5726de4c438d85794e021f48 # shrinks to server_name = "aaaa", media_id = "aa00AA00", ts_secs = 0
+cc f1e43216fa7c80a299124375db457da2436138626a38ffda874c2b8ab4501e5a # shrinks to server_name = "aaaa", media_id = "aAAaA0Aa", ts_secs = 0
+cc ef4d2b4154d85a432f7105fbed8ad23597e4300839f312eaead9801904366997 # shrinks to media_id = "aAaaaAaA", ts_secs = 0
